@@ -38,6 +38,10 @@ Paths in the scripts default to the authors' project folder; pass your own folde
 Python 3 with pandas, numpy, scikit-learn, xgboost, tensorflow/pytorch (deep nets and depth maps),
 transformers (protein language model features), matplotlib, pyarrow, openpyxl, python-docx.
 
+## Licence
+
+Code is released under the MIT licence (see `LICENSE`).
+
 ## Citation
 
 Please cite the paper (details to be added on publication).
