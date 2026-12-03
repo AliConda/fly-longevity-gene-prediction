@@ -1,0 +1,40 @@
+# Raw and large derived data: downloaded by code/01_data/00_download_raw_data.py or archived on Zenodo
+data/
+raw/
+*.tar
+*.tar.gz
+*.zip
+*.parquet
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.keras
+depth_maps*/
+features_protein_ai.csv
+Big_dady*
+
+# Unpublished manuscript files (under review)
+*.docx
+*.doc
+manuscript/
+manuscript_text.py
+09_cover_letter.py
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

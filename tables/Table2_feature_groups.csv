@@ -1,0 +1,8 @@
+group,code,columns,genes_with_data
+"Functional annotation tags (GO, UniProt keywords), cleaned",job,1309,11128
+Protein language-model embedding (ESM-2 650M),protein_ai,1281,13974
+Tissue and cell expression,body_map,64,13625
+Subcellular location,location,19,10469
+"Orthologues in human, mouse, worm, yeast",cousins,14,12137
+"Interaction partners (STRING without text-mining, FlyBase)",friends,4,11958
+Total model input,,2691,13986

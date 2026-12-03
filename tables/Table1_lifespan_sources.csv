@@ -1,0 +1,16 @@
+source,source_code,records_all_species,fly_records,fly_genes,fly_genes_not_in_databases,tier
+FlyBase FB2026_03 allele phenotypes,FlyBase_FB2026_03,3720,3720,1694,,database
+SynergyAge (2020 release),SynergyAge_2020,11509,242,36,,database
+"GenAge model organisms, Build 21",GenAge_build21,2205,202,198,,database
+Marques et al. 2026,Marques2026_eLife,114,114,38,34.0,strong
+Parker et al. 2020,Parker2020_G3,114,114,57,38.0,strong
+Huang et al. 2020,Huang2020_Mackay,90,90,15,11.0,strong
+Shen et al. 2009,Shen2009_Tower,120,68,13,5.0,strong
+Copeland et al. 2009,Copeland2009_CurrBiol,96,96,45,26.0,medium
+Tsou et al. 2012,Tsou2012_PLoSOne,8,8,8,6.0,medium
+Nakayama et al. 2014,Nakayama2014_Aigaki,47,47,39,22.0,one sex
+Paik et al. 2012,Paik2012_MAD,29,29,29,24.0,one sex
+Durham et al. 2014,Durham2014_NatCommun,16,16,16,12.0,one sex
+Murali 2024 (PhD thesis),Murali2024_LancasterPhD,7,7,7,3.0,one sex
+Ren et al. 2009,Ren2009_ExpGerontol,3,3,3,1.0,one sex
+Magwire et al. 2010,Magwire2010_PLoSGenet,1996,1996,525,406.0,weak

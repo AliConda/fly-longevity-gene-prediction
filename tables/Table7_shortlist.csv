@@ -1,0 +1,21 @@
+gene_symbol,gene_id,fame_band,papers,rank_among_unknown,min_pct,p_hit_band,prior_evidence,RNAi_lines,overexpression_lines,note,human_orthologue
+Traf6,FBgn0265464,5,147.0,1,0.9952737298148876,0.9550173010380624,none found,4,2,Toll/IMD/JNK immune and stress signalling adaptor; no fly lifespan test found,TRAF6 (9/9)
+egr,FBgn0033483,5,518.0,3,0.9907715023994094,0.9515570934256056,none found,5,3,"Fly TNF (eiger), JNK signalling, inflammation and nutrient sensing; no fly lifespan test found",EDA (4/9)
+Tak1,FBgn0026323,5,389.0,4,0.995268138801262,0.9515570934256056,none found,12,7,Kinase in IMD and JNK pathways; immune-pathway genes nearby change lifespan (Kounatidis 2017) but Tak1 itself not tested,MAP3K7 (7/9)
+Sik3,FBgn0262103,5,100.0,7,0.992744479495268,0.9307958477508652,none found,12,0,"LKB1-SIK3-HDAC4 fasting/lipid pathway; papers test lipid metabolism and viability, not lifespan",SIK3 (2/9)
+Oamb,FBgn0024944,5,209.0,8,0.9870991522300036,0.9307958477508652,none found,6,2,"Octopamine receptor; octopamine-deficient Tbh mutants are short-lived, Oamb itself not tested",none
+Pepck1,FBgn0003067,5,181.0,9,0.9926172019195276,0.9273356401384084,worm orthologue tested,6,2,Gluconeogenesis; worm pck-2 overexpression extends median lifespan and is needed for dietary-restriction benefit; not tested in flies,PCK1 (9/9)
+Scm,FBgn0003334,5,262.0,10,0.9901926444833624,0.9273356401384084,none found,9,3,Polycomb group chromatin silencer; no fly lifespan test found,"SCMH1 (7/9), SCML2 (7/9)"
+Ogdh1,FBgn0010352,5,121.0,11,0.990893169877408,0.9273356401384084,none found,6,2,2-oxoglutarate dehydrogenase (TCA cycle); no fly lifespan test found,"OGDH (9/9), OGDHL (9/9)"
+ATPsynF,FBgn0035032,4,63.0,33,0.9754816112084064,0.992063492063492,fly paralogue tested,3,1,ATP synthase subunit; RNAi of related subunit ATPsyn-d extends female lifespan (Sun et al. 2014); ATPsynF RNAi in Copeland 2009 screen not assessable,ATP5MF (9/9)
+Kdm4B,FBgn0053182,4,80.0,36,0.9826703426545884,0.992063492063492,fly paralogue tested,8,0,H3K9/K36 demethylase; Kdm4A mutants reported short-lived (cited in Tsurumi 2019); Kdm4B not tested,"KDM4C (6/9), KDM4D (6/9), KDM4E (6/9), KDM4F (6/9)"
+TP53INP,FBgn0035542,4,60.0,64,0.9542266519010704,0.992063492063492,none found,8,0,"dDOR, autophagy regulator; only paraquat survival tested, not lifespan","TP53INP1 (5/9), TP53INP2 (5/9)"
+RagC-D,FBgn0033272,4,79.0,76,0.9623477297895904,0.992063492063492,worm orthologue tested,6,4,"Rag GTPase, amino-acid sensing to TOR; worm raga-1 loss extends lifespan; no fly lifespan test found","RRAGC (9/9), RRAGD (9/9)"
+ATPsyndelta,FBgn0028342,4,73.0,100,0.9484048838125246,0.984126984126984,fly paralogue tested,1,0,ATP synthase subunit; related ATPsyn-d RNAi extends lifespan; Magwire 2010 weak screen only,ATP5F1D (9/9)
+Men-b,FBgn0029155,4,81.0,112,0.9499124343257443,0.9761904761904762,fly paralogue tested,7,0,Malic enzyme paralog; Men (not Men-b) larval overexpression extends lifespan; Magwire 2010 weak screen only,ME3 (9/9)
+C1GalTA,FBgn0032078,4,71.0,114,0.9616660523405824,0.9761904761904762,none found,4,2,O-glycan core 1 galactosyltransferase; Magwire 2010 weak screen only,C1GALT1 (8/9)
+NO66,FBgn0266570,4,53.0,115,0.9583486914854404,0.9761904761904762,none found,3,0,JmjC demethylase/hydroxylase; no fly lifespan test found,RIOX1 (8/9)
+unmet,FBgn0023522,3,41.0,51,0.9704608113430484,1.0,none found,4,0,SAM (methionine) sensor upstream of mTORC1 (Samtor-like); methionine restriction extends lifespan; no lifespan phenotype on FlyBase,CARNMT1 (9/9)
+Grx1,FBgn0036820,3,46.0,67,0.9653520088462956,1.0,none found,2,0,"Glutaredoxin, redox balance; no fly lifespan test found",GLRX2 (7/9)
+Nadk1a,FBgn0033853,3,49.0,70,0.976041282712864,1.0,none found,7,1,"NAD kinase, NADPH supply; no fly lifespan test found",NADK (9/9)
+ND-51L1,FBgn0034251,3,42.0,84,0.973421926910299,1.0,none found,3,0,Testis-biased paralog of complex I subunit ND-51; complex I RNAi can extend lifespan (Copeland 2009) but this paralog may act mainly in testis,NDUFV1 (4/9)

@@ -1,0 +1,9 @@
+comparison,lo,hi
+Ensemble: XGBoost + linear SVM + branched network minus paper count,0.03060644127058924,0.08633246339251438
+XGBoost (tuned) minus paper count,0.017086727391762386,0.07489899841599501
+Linear SVM (tuned) minus paper count,0.019683718386298385,0.06813115129806527
+"Neural network, branched (tuned) minus paper count",0.014276221439004144,0.06729772038868351
+"Ensemble minus paper count, band 3",0.0024269468445992878,0.0329351362927539
+"Ensemble minus paper count, band 4",0.026572844670440018,0.09344816453148803
+"Ensemble minus paper count, band 5",0.05812413868317479,0.13945321588446086
+Ensemble AP,0.1728965284044032,0.23362219039050922

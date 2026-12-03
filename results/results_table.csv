@@ -1,0 +1,81 @@
+experiment,trained_on,judged_on,avg_precision,avg_precision_sd,avg_precision_random,hits_in_top20_per_fold,recall_top5pct,no_genes_avg_rank_pct,notes,data_version
+exp_0_baseline,nothing (rule),absolute_yes,0.0657,0.0256,0.0344,4.2,0.157,0.466,sum of worm/mouse/yeast cousin changes lifespan,"clean (uses only cousin columns, not affected)"
+exp_0_baseline,nothing (rule),any_yes,0.1625,0.0177,0.121,9.0,0.106,0.466,sum of worm/mouse/yeast cousin changes lifespan,"clean (uses only cousin columns, not affected)"
+exp_1_Random_Forest,absolute_yes,absolute_yes,0.138,0.0182,0.0344,5.0,0.239,0.194,"500 trees, min_leaf 5, balanced_subsample, NaN->0",OLD v0: had lifespan GO tag + uncleaned job tags
+exp_1_Random_Forest,absolute_yes,any_yes,0.3265,0.0169,0.121,11.2,0.177,0.194,"500 trees, min_leaf 5, balanced_subsample, NaN->0",OLD v0: had lifespan GO tag + uncleaned job tags
+exp_1_Random_Forest,any_yes,absolute_yes,0.1227,0.0273,0.0344,4.2,0.215,0.242,"500 trees, min_leaf 5, balanced_subsample, NaN->0",OLD v0: had lifespan GO tag + uncleaned job tags
+exp_1_Random_Forest,any_yes,any_yes,0.3306,0.0162,0.121,11.8,0.175,0.242,"500 trees, min_leaf 5, balanced_subsample, NaN->0",OLD v0: had lifespan GO tag + uncleaned job tags
+exp_1b_fame_only,nothing (paper count),absolute_yes,0.1387,0.007,0.0344,4.2,0.257,0.249,score = FlyBase papers mentioning gene,"n/a (paper count only, not affected)"
+exp_1b_fame_only,nothing (paper count),any_yes,0.3262,0.0063,0.121,10.2,0.179,0.249,score = FlyBase papers mentioning gene,"n/a (paper count only, not affected)"
+exp_2_XGBOOST,absolute_yes,absolute_yes,0.1685,0.0285,0.0344,7.2,0.258,0.203,"500 trees, depth 4, lr 0.05, colsample 0.3, scale_pos_weight, clean X",OLD v1: uncleaned job tags
+exp_2_XGBOOST,absolute_yes,any_yes,0.3321,0.0191,0.121,13.4,0.181,0.203,"500 trees, depth 4, lr 0.05, colsample 0.3, scale_pos_weight, clean X",OLD v1: uncleaned job tags
+exp_2_XGBOOST,any_yes,absolute_yes,0.1641,0.0406,0.0344,7.2,0.255,0.25,"500 trees, depth 4, lr 0.05, colsample 0.3, scale_pos_weight, clean X",OLD v1: uncleaned job tags
+exp_2_XGBOOST,any_yes,any_yes,0.3548,0.0257,0.121,13.4,0.197,0.25,"500 trees, depth 4, lr 0.05, colsample 0.3, scale_pos_weight, clean X",OLD v1: uncleaned job tags
+exp_2b_xgb_full,absolute_yes,absolute_yes,0.1685,0.0285,0.0344,7.2,0.258,0.203,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_full,absolute_yes,any_yes,0.3321,0.0191,0.121,13.4,0.181,0.203,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_protein_ai,absolute_yes,absolute_yes,0.1924,0.0246,0.0344,6.8,0.305,0.197,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_protein_ai,absolute_yes,any_yes,0.34,0.0127,0.121,14.2,0.191,0.197,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_job,absolute_yes,absolute_yes,0.1294,0.0304,0.0344,5.4,0.208,0.212,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_job,absolute_yes,any_yes,0.3023,0.0262,0.121,11.0,0.165,0.212,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_body_map,absolute_yes,absolute_yes,0.1639,0.0324,0.0344,7.2,0.253,0.269,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_body_map,absolute_yes,any_yes,0.3224,0.0133,0.121,12.2,0.181,0.269,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_location,absolute_yes,absolute_yes,0.1647,0.0245,0.0344,6.2,0.261,0.193,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_location,absolute_yes,any_yes,0.3307,0.0169,0.121,11.8,0.182,0.193,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_friends,absolute_yes,absolute_yes,0.1417,0.0259,0.0344,6.0,0.233,0.227,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_friends,absolute_yes,any_yes,0.299,0.0186,0.121,11.8,0.166,0.227,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_cousins,absolute_yes,absolute_yes,0.1704,0.0251,0.0344,7.2,0.269,0.226,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_without_cousins,absolute_yes,any_yes,0.3322,0.0153,0.121,13.2,0.178,0.226,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_protein_ai,absolute_yes,absolute_yes,0.0753,0.0179,0.0344,1.8,0.125,0.276,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_protein_ai,absolute_yes,any_yes,0.2173,0.0104,0.121,5.6,0.11,0.276,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_job,absolute_yes,absolute_yes,0.1903,0.0481,0.0344,8.4,0.296,0.317,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_job,absolute_yes,any_yes,0.3071,0.0219,0.121,14.6,0.187,0.317,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_body_map,absolute_yes,absolute_yes,0.081,0.0125,0.0344,2.6,0.151,0.233,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_body_map,absolute_yes,any_yes,0.2172,0.0099,0.121,7.2,0.108,0.233,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_location,absolute_yes,absolute_yes,0.0636,0.0107,0.0344,1.0,0.094,0.325,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_location,absolute_yes,any_yes,0.2099,0.0189,0.121,5.8,0.103,0.325,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_friends,absolute_yes,absolute_yes,0.1142,0.0267,0.0344,5.6,0.188,0.284,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_friends,absolute_yes,any_yes,0.282,0.015,0.121,10.6,0.16,0.284,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_cousins,absolute_yes,absolute_yes,0.0827,0.0142,0.0344,4.6,0.14,0.448,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2b_xgb_only_cousins,absolute_yes,any_yes,0.2282,0.0153,0.121,9.4,0.119,0.448,drop-one / only-one feature group,OLD v1: uncleaned job tags
+exp_2d_XGB_clean_job,absolute_yes,absolute_yes,0.1513,0.0226,0.0344,6.2,0.237,0.218,"same XGBoost as exp_2, job tags without lifespan papers",clean
+exp_2d_XGB_clean_job,absolute_yes,any_yes,0.3173,0.0201,0.121,12.0,0.171,0.218,"same XGBoost as exp_2, job tags without lifespan papers",clean
+exp_2d_XGB_clean_job,any_yes,absolute_yes,0.1374,0.0264,0.0344,4.8,0.232,0.225,"same XGBoost as exp_2, job tags without lifespan papers",clean
+exp_2d_XGB_clean_job,any_yes,any_yes,0.3287,0.0178,0.121,11.2,0.184,0.225,"same XGBoost as exp_2, job tags without lifespan papers",clean
+exp_1_RF_clean,absolute_yes,absolute_yes,0.1125,0.0198,0.0344,4.2,0.199,0.205,"same forest as exp_1, clean X",clean
+exp_1_RF_clean,absolute_yes,any_yes,0.3038,0.0192,0.121,10.4,0.166,0.205,"same forest as exp_1, clean X",clean
+exp_1_RF_clean,any_yes,absolute_yes,0.1051,0.0172,0.0344,3.2,0.19,0.252,"same forest as exp_1, clean X",clean
+exp_1_RF_clean,any_yes,any_yes,0.3128,0.0133,0.121,11.0,0.168,0.252,"same forest as exp_1, clean X",clean
+exp_3_SVM_linear,absolute_yes,absolute_yes,0.1203,0.0255,0.0344,5.6,0.223,0.391,linear: LinearSVC C=0.001,clean
+exp_3_SVM_linear,absolute_yes,any_yes,0.2367,0.0273,0.121,11.6,0.15,0.391,linear: LinearSVC C=0.001,clean
+exp_3_SVM_linear,any_yes,absolute_yes,0.1162,0.0372,0.0344,4.8,0.189,0.294,linear: LinearSVC C=0.001,clean
+exp_3_SVM_linear,any_yes,any_yes,0.2759,0.015,0.121,10.2,0.165,0.294,linear: LinearSVC C=0.001,clean
+exp_3_SVM_rbf,absolute_yes,absolute_yes,0.1136,0.0126,0.0344,4.0,0.189,0.268,"rbf: median fill, scale, PCA 100, SVC C=1",clean
+exp_3_SVM_rbf,absolute_yes,any_yes,0.2452,0.0043,0.121,7.6,0.123,0.268,"rbf: median fill, scale, PCA 100, SVC C=1",clean
+exp_3_SVM_rbf,any_yes,absolute_yes,0.1041,0.0153,0.0344,3.6,0.182,0.312,"rbf: median fill, scale, PCA 100, SVC C=1",clean
+exp_3_SVM_rbf,any_yes,any_yes,0.2745,0.0107,0.121,9.4,0.15,0.312,"rbf: median fill, scale, PCA 100, SVC C=1",clean
+exp_3b_SVM_linear_tuned,absolute_yes,absolute_yes,0.1529,0.0209,0.0344,6.8,0.252,0.267,"nested CV: 3 inner family folds, grid on C (and PCA, gamma for rbf)",clean
+exp_3b_SVM_linear_tuned,absolute_yes,any_yes,0.29,0.0298,0.121,12.4,0.17,0.267,"nested CV: 3 inner family folds, grid on C (and PCA, gamma for rbf)",clean
+exp_3b_SVM_rbf_tuned,absolute_yes,absolute_yes,0.1453,0.0191,0.0344,5.0,0.238,0.254,"nested CV: 3 inner family folds, grid on C (and PCA, gamma for rbf)",clean
+exp_3b_SVM_rbf_tuned,absolute_yes,any_yes,0.3314,0.0228,0.121,11.2,0.183,0.254,"nested CV: 3 inner family folds, grid on C (and PCA, gamma for rbf)",clean
+exp_3c_SVM_linear_tuned_ext,absolute_yes,absolute_yes,0.1829,0.0221,0.0344,6.6,0.279,0.232,"nested CV, extended grid toward smaller C",clean
+exp_3c_SVM_linear_tuned_ext,absolute_yes,any_yes,0.3402,0.0271,0.121,12.4,0.195,0.232,"nested CV, extended grid toward smaller C",clean
+exp_3c_SVM_rbf_tuned_ext,absolute_yes,absolute_yes,0.1617,0.0309,0.0344,6.2,0.256,0.247,"nested CV, extended grid toward smaller C",clean
+exp_3c_SVM_rbf_tuned_ext,absolute_yes,any_yes,0.3383,0.0225,0.121,12.2,0.188,0.247,"nested CV, extended grid toward smaller C",clean
+exp_2e_XGB_tuned,absolute_yes,absolute_yes,0.1848,0.0266,0.0344,8.4,0.266,0.176,"nested CV: 3 inner family folds, 25 random settings",clean
+exp_2e_XGB_tuned,absolute_yes,any_yes,0.3472,0.0225,0.121,13.4,0.179,0.176,"nested CV: 3 inner family folds, 25 random settings",clean
+exp_4_DL_branched,absolute_yes,absolute_yes,0.1819,0.031,0.0344,7.4,0.275,0.214,"Keras, nested CV: 3 inner family folds, 8 settings, 5 random starts averaged",clean
+exp_4_DL_branched,absolute_yes,any_yes,0.3257,0.0291,0.121,12.6,0.182,0.214,"Keras, nested CV: 3 inner family folds, 8 settings, 5 random starts averaged",clean
+exp_4_DL_flat,absolute_yes,absolute_yes,0.1676,0.0248,0.0344,7.4,0.235,0.142,"Keras, nested CV: 3 inner family folds, 8 settings, 5 random starts averaged",clean
+exp_4_DL_flat,absolute_yes,any_yes,0.3079,0.025,0.121,12.4,0.16,0.142,"Keras, nested CV: 3 inner family folds, 8 settings, 5 random starts averaged",clean
+exp_5_svm_tuned_without_shape,absolute_yes,absolute_yes,0.1874,0.0284,0.035,6.8,0.284,0.223,"genes with all 3D numbers real (13,139); nested CV as exp_3c",clean
+exp_5_svm_tuned_without_shape,absolute_yes,any_yes,0.3376,0.0257,0.1228,12.8,0.191,0.223,"genes with all 3D numbers real (13,139); nested CV as exp_3c",clean
+exp_5_svm_tuned_with_shape,absolute_yes,absolute_yes,0.1868,0.0279,0.035,6.6,0.286,0.223,"genes with all 3D numbers real (13,139); nested CV as exp_3c",clean
+exp_5_svm_tuned_with_shape,absolute_yes,any_yes,0.3374,0.0257,0.1228,12.8,0.19,0.223,"genes with all 3D numbers real (13,139); nested CV as exp_3c",clean
+exp_5_xgb_tuned_without_shape,absolute_yes,absolute_yes,0.1786,0.0198,0.035,7.0,0.263,0.188,"genes with all 3D numbers real (13,139); nested CV as exp_2e",clean
+exp_5_xgb_tuned_without_shape,absolute_yes,any_yes,0.343,0.0237,0.1228,12.0,0.184,0.188,"genes with all 3D numbers real (13,139); nested CV as exp_2e",clean
+exp_5_xgb_tuned_with_shape,absolute_yes,absolute_yes,0.1795,0.0269,0.035,7.4,0.276,0.284,"genes with all 3D numbers real (13,139); nested CV as exp_2e",clean
+exp_5_xgb_tuned_with_shape,absolute_yes,any_yes,0.3431,0.0158,0.1228,12.8,0.186,0.284,"genes with all 3D numbers real (13,139); nested CV as exp_2e",clean
+exp_5_dl_tuned_without_shape,absolute_yes,absolute_yes,0.186,0.0258,0.035,7.8,0.27,0.232,"genes with all 3D numbers real (13,139); nested CV as exp_4",clean
+exp_5_dl_tuned_without_shape,absolute_yes,any_yes,0.3191,0.0193,0.1228,12.4,0.175,0.232,"genes with all 3D numbers real (13,139); nested CV as exp_4",clean
+exp_5_dl_tuned_with_shape,absolute_yes,absolute_yes,0.1919,0.0232,0.035,7.6,0.285,0.255,"genes with all 3D numbers real (13,139); nested CV as exp_4; 4th branch = shape",clean
+exp_5_dl_tuned_with_shape,absolute_yes,any_yes,0.3227,0.0235,0.1228,12.8,0.178,0.255,"genes with all 3D numbers real (13,139); nested CV as exp_4; 4th branch = shape",clean

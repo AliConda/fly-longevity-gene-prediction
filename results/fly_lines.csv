@@ -1,0 +1,21 @@
+gene_symbol,RNAi,RNAi_centres,overexpression,overexpression_centres,mutant_or_insertion,mutant_or_insertion_centres,CRISPR_guide,CRISPR_guide_centres,other,other_centres
+Traf6,4,Vienna 3; Bloomington 1,2,Bloomington 2,3,Bloomington 3,1,Bloomington 1,0,
+egr,5,Vienna 3; Bloomington 2,3,Bloomington 2; Vienna 1,9,Bloomington 9,4,Bloomington 3; NIG-Fly 1,1,Vienna 1
+Tak1,12,Bloomington 6; NIG-Fly 4; Vienna 2,7,Bloomington 6; Vienna 1,6,Bloomington 6,1,Bloomington 1,1,Vienna 1
+Sik3,12,Vienna 5; Bloomington 5; NIG-Fly 2,0,,6,Bloomington 6,0,,0,
+Oamb,6,Vienna 2; Bloomington 2; NIG-Fly 2,2,Bloomington 2,17,Bloomington 17,1,Bloomington 1,0,
+Pepck1,6,Vienna 3; NIG-Fly 2; Bloomington 1,2,Vienna 2,2,Bloomington 2,2,Bloomington 1; NIG-Fly 1,0,
+Scm,9,Vienna 3; Bloomington 3; NIG-Fly 3,3,FlyORF 2; Vienna 1,4,Bloomington 3; Kyoto 1,0,,0,
+Ogdh1,6,Vienna 3; NIG-Fly 2; Bloomington 1,2,Bloomington 2,4,Bloomington 4,1,Bloomington 1,0,
+ATPsynF,3,Vienna 3,1,Vienna 1,1,Bloomington 1,0,,0,
+Kdm4B,8,Bloomington 3; NIG-Fly 3; Vienna 2,0,,10,Bloomington 7; Kyoto 3,0,,0,
+TP53INP,8,Vienna 3; Bloomington 3; NIG-Fly 2,0,,5,Bloomington 4; KDRC 1,0,,0,
+RagC-D,6,Vienna 3; NIG-Fly 2; Bloomington 1,4,Bloomington 3; FlyORF 1,1,Bloomington 1,0,,0,
+ATPsyndelta,1,Vienna 1,0,,1,Bloomington 1,1,Bloomington 1,1,Vienna 1
+Men-b,7,Vienna 3; Bloomington 2; NIG-Fly 2,0,,7,Bloomington 7,0,,1,Vienna 1
+C1GalTA,4,Vienna 3; Bloomington 1,2,Bloomington 2,8,Bloomington 5; NIG-Fly 2; Kyoto 1,1,NIG-Fly 1,1,Bloomington 1
+NO66,3,Vienna 1; Bloomington 1; NIG-Fly 1,0,,3,Bloomington 2; KDRC 1,0,,0,
+unmet,4,Vienna 2; NIG-Fly 1; Bloomington 1,0,,2,Bloomington 1; Kyoto 1,0,,0,
+Grx1,2,Vienna 2,0,,2,Bloomington 2,0,,0,
+Nadk1a,7,NIG-Fly 3; Vienna 2; Bloomington 2,1,Bloomington 1,6,Bloomington 5; Kyoto 1,1,NIG-Fly 1,0,
+ND-51L1,3,Vienna 2; Bloomington 1,0,,1,Bloomington 1,0,,0,

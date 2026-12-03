@@ -1,0 +1,6 @@
+label,genes,detail
+absolute_yes (strong positive),482,"extended by switching off 329, on 105, both 48"
+yes (weaker positive: only shortened),1209,
+no (tested negative),13,
+unknown,12282,"never tested 11827, tested but unclear 455"
+total protein-coding genes,13986,positives blocked because effect only in weak/toxicity screens: 156
