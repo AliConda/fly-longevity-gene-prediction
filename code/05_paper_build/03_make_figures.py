@@ -1,6 +1,6 @@
-"""Step 3. Figures 2-5, as GeroScience asks (Fig. 1 is made by 03b_make_fig1.py):
+"""Step 3. Figures 3-6, as GeroScience asks (Fig. 1 is made by 03b_make_fig1.py, Fig. 2 by 10_make_image_x_data_sources.py; renumbered 3 Dec 2026):
  - separate files named Fig1.tif ... (TIFF, RGB 8 bit, LZW) plus a vector PDF of each;
- - charts/diagrams (line art) at 1200 dpi; Fig. 5 contains depth images (combination art) at 600 dpi;
+ - charts/diagrams (line art) at 1200 dpi; Fig. 6 contains depth images (combination art) at 600 dpi;
  - Arial (Liberation Sans, metrically identical, if Arial is absent), 7-9 pt at final size;
  - no titles inside figures; Okabe-Ito colour-blind-safe colours, plus hatching / direct labels.
 Widths: 174 mm (double column) for all figures.
@@ -36,7 +36,7 @@ def save(fig, name, dpi):
 
 # Fig. 1 (illustrated overview) is made by 03b_make_fig1.py
 
-# ---------------- box / arrow helpers (used by Fig. 5)
+# ---------------- box / arrow helpers (used by Fig. 6)
 def box(ax, x, y, w, h, text, fc="#FFFFFF", ec=INK, bold_first=True, fs=7.5):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.004,rounding_size=0.012", fc=fc, ec=ec, lw=0.7))
     ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs, linespacing=1.25)
@@ -45,7 +45,7 @@ def arrow(ax, x1, y1, x2, y2):
 L = "#FFF4DE"; F = "#E3F1FB"; M = "#E8F0F8"; S = "#FBE6DA"
 
 
-# ---------------- Fig. 3 overall AP (line art)
+# ---------------- Fig. 4 overall AP (line art)
 m = pd.read_csv(T / "Table3_model_performance.csv")
 m = m[m.group.fillna("clean") == "clean"].copy()
 order = ["Cousin rule (no learning)", "Random forest (untuned)", "Paper count only", "XGBoost (untuned)", "RBF SVM (tuned)",
@@ -70,9 +70,9 @@ from matplotlib.patches import Patch
 ax.legend(handles=[Patch(fc=GREY, label="no-learning rule"), Patch(fc=ORANGE, hatch="////", ec="white", label="paper count only"),
                    Patch(fc=SKY, label="untuned model"), Patch(fc=BLUE, label="tuned model (nested CV)"), Patch(fc=VERM, label="rank-average ensemble")],
           loc="upper right", frameon=False, bbox_to_anchor=(1.0, 1.0))
-save(fig, "Fig3", 1200)
+save(fig, "Fig4", 1200)
 
-# ---------------- Fig. 4 fame bands (line art)
+# ---------------- Fig. 5 fame bands (line art)
 b = pd.read_csv(T / "Table4_fame_bands.csv")
 series = [("paper_count", "Paper count only", ORANGE, "////"), ("xgb_tuned", "XGBoost (tuned)", SKY, None),
           ("linear_svm_tuned", "Linear SVM (tuned)", BLUE, None), ("ensemble3", "Ensemble (3 tuned models)", VERM, None)]
@@ -93,9 +93,9 @@ for panel, ax in zip("ab", axs):
     ax.text(-0.13 if panel == "a" else -0.12, 1.06, panel, transform=ax.transAxes, fontsize=10, fontweight="bold", va="top")
 h, l = axs[0].get_legend_handles_labels()
 fig.legend(h, l, loc="upper center", ncol=5, frameon=False, bbox_to_anchor=(0.53, 1.0), columnspacing=1.2, handlelength=1.6)
-save(fig, "Fig4", 1200)
+save(fig, "Fig5", 1200)
 
-# ---------------- Fig. 2 drop-one / only-one group (line art)
+# ---------------- Fig. 3 drop-one / only-one group (line art)
 d = pd.read_csv(EXP / "exp_2b_drop_one_group/results/drop_one_group.csv")
 full = float(d.query("run=='full'").AP.iloc[0])
 gname = {"job": "Function tags", "protein_ai": "ESM-2 embedding", "friends": "Interaction partners", "body_map": "Expression",
@@ -117,9 +117,9 @@ for ax, kind, colr, pl in [(axs[0], "without", BLUE, "a"), (axs[1], "only", SKY,
     ax.set_title("Model trained without this group" if kind == "without" else "Model trained on this group only", fontsize=8, pad=12)
     ax.text(-0.04 if pl == "b" else -0.30, 1.13, pl, transform=ax.transAxes, fontsize=10, fontweight="bold", va="top")
 axs[0].set_yticks(np.arange(len(grp))[::-1]); axs[0].set_yticklabels([gname[g] for g in grp])
-save(fig, "Fig2", 1200)
+save(fig, "Fig3", 1200)
 
-# ---------------- Fig. 5 depth maps (combination art: images + lettering), 600 dpi
+# ---------------- Fig. 6 depth maps (combination art: images + lettering), 600 dpi
 D = ROOT / "Nov3D/test_lab/results/FBgn0003462/depth_maps"
 names = [("x_from_minus", "x, − end"), ("x_from_plus", "x, + end"), ("y_from_minus", "y, − end"), ("y_from_plus", "y, + end"), ("z_from_minus", "z, − end"), ("z_from_plus", "z, + end")]
 nov = pd.read_csv(T / "Table6_depth_map_experiments.csv")
@@ -163,4 +163,4 @@ axd.bar(range(4), vals, yerr=sds, color=[GREY, BLUE, SKY, VERM], width=0.65, err
 for xi, v, sd in zip(range(4), vals, sds): axd.text(xi, v + sd + 0.006, f"{v:.3f}", ha="center", fontsize=6.5)
 axd.set_xticks(range(4)); axd.set_xticklabels(["random", "depth\nmaps", "XGBoost", "XGBoost\n+ maps"], fontsize=6.5)
 axd.set_ylabel("AP, strong positives"); axd.set_ylim(0, 0.25)
-save(fig, "Fig5", 600)
+save(fig, "Fig6", 600)

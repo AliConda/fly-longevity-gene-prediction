@@ -15,6 +15,7 @@ raw/
 *.joblib
 *.keras
 depth_maps*/
+!code/**/depth_maps*/
 features_protein_ai.csv
 Big_dady*
 
